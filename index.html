@@ -77,6 +77,8 @@
     .meta{font-size:12px;color:var(--muted)}
     #achievements .meta{font-size:13px}
     .sub-title{font-weight:600;margin:10px 0 4px}
+    .group-title{margin:18px 0 6px;padding-bottom:4px;font-size:15px;border-bottom:1px solid var(--line)}
+    .group-title:first-of-type{margin-top:6px}
     .sub-block{margin:10px 0}
     .kv{margin:10px 0}
     .kv dt{font-weight:600;margin:8px 0 2px}
@@ -176,10 +178,10 @@
           <li><a href="#about">About me</a></li>
           <li><a href="#skills">Skills</a></li>
           <li><a href="#work">Work Experience</a></li>
-          <li><a href="#awards">受賞・メディア・登壇</a></li>
           <li><a href="#achievements">コンペ上位実績</a></li>
-          <li><a href="#community">コミュニティ活動</a></li>
-          <li><a href="#papers">Papers</a></li>
+          <li><a href="#community">登壇・コミュニティ活動</a></li>
+          <li><a href="#media">審査・寄稿・メディア</a></li>
+          <li><a href="#papers">論文・受賞</a></li>
           <li><a href="#education">Education</a></li>
           <li><a href="#contact">Contact</a></li>
         </ul>
@@ -238,8 +240,6 @@
           </dl>
         </div>
 
-
-
         <br>
         
         <div class="item">
@@ -268,23 +268,6 @@
       </section>
 
       
-      <section id="awards">
-        <h2 class="sec-title">受賞・メディア・登壇</h2>
-        <ul>
-          <li>2026 : GENIAC-PRIZE 2026（経済産業省・NEDO）テーマ1 審査員（厚生労働省 領域）: <a href="https://geniac-prize.nedo.go.jp/theme1/" target="_blank" rel="noopener">審査員一覧</a></li>
-          <li>2026 : 第65回日本臨床細胞学会（秋期大会）メタバース座談会【エンジニア×現場】「細胞診×AI・プログラミング 超入門 ＆ 現場の『こんなの欲しい！』座談会」司会・進行・プレゼンター : <a href="https://www.jscc65atm.jp/metaverse_detail.html" target="_blank" rel="noopener">座談会スケジュール</a></li>
-          <li>2026 : 第65回日本臨床細胞学会（秋期大会）メタバース企画「デジタルパソロジーの未来を体感しよう！」談話会5「システムを組んでみたい人、プロが指導します！」担当 : <a href="https://www.jscc65atm.jp/metaverse_kikaku_1.html" target="_blank" rel="noopener">企画ページ</a> ／ <a href="https://github.com/sugupoko/pathology-shift-demo" target="_blank" rel="noopener">デモ（GitHub）</a></li>
-          <li>2026 : 博報堂テクノロジーズ主催「AI×ドメイン実践ナレッジ共有会 〜5社の事例から学ぶAIと自社事業の掛け合わせ方〜」運営・登壇（「『どこ』から『なぜ』へ — 医療AIコンペの変化と、臨床検査の現場への落とし込み」）: <a href="https://hakuhodo-technologies.connpass.com/event/406497/" target="_blank" rel="noopener">イベントページ</a></li>
-          <li>2026 : Web記事 寄稿 : Think IT 連載「Kaggleは○○に役立つ」第5回 —『Kaggleは「次の一歩へ踏み出す」のに役に立つ』（組み込み→画像AI→医療AI、3段階の越境が教えてくれたこと） : <a href="https://thinkit.co.jp/article/39425" target="_blank" rel="noopener">記事</a></li>
-          <li>2026 : 書籍寄稿 :「Kaggleのチュートリアル第7版」（カレーちゃん 著）に『成長速度を上げる「場」のつくり方』を寄稿。刊行記念オンラインイベントでLT・パネル登壇 : <a href="https://www.amazon.co.jp/dp/B0H71K7BSS/" target="_blank" rel="noopener">Amazon</a> ／ <a href="https://note.com/currypurin/n/nadeecf1c48d8" target="_blank" rel="noopener">イベント</a></li>
-          <li>2026 : 第24回 日本デジタルパソロジー・AI研究会総会（JSDP2026）OS3-2「機械学習コンペティションと医療AIの動向」登壇</li>
-          <li>2026 : 第55回日本神経放射線学会 シンポジウム4「インフォマティクス」登壇（SY4-1「Kaggleで学ぶAI技術と医療AIの現場実装に向けて」）: <a href="https://cs-oto3.com/jsnr55/program.html" target="_blank" rel="noopener">プログラム</a></li>
-          <li>2025 : 書籍インタビュー掲載 : <br><a href="https://www.shoeisha.co.jp/book/detail/9784798187457" target="_blank" rel="noopener">　目指せメダリスト！Kaggle実験管理術 着実にコンペで成果を出すためのノウハウ</a></li>
-          <li>2025 : 名古屋大学 DEC Integrity イベント 登壇 : <a href="https://dec.nagoya-u.ac.jp/integrity/16003.html" target="_blank" rel="noopener">イベントページ</a></li>
-          <li>2024 : Sony Discover Sony kaggle master インタビュー : <a href="https://www.sony.com/ja/SonyInfo/DiscoverSony/articles/202412/KaggleMaster/" target="_blank" rel="noopener">記事</a></li>
-          <li>2017 : 映像情報メディア学会 鈴木記念奨励賞</li>
-        </ul>
-      </section>
 
       
       <section id="achievements">
@@ -325,9 +308,10 @@
         <p class="meta">Kaggle コンペのメダル合計：金4・銀10・銅4（詳細は <a href="https://www.kaggle.com/sugupoko" target="_blank" rel="noopener">Kaggle プロフィール</a>）</p>
       </section>
 
-       
       <section id="community">
-        <h2 class="sec-title">コミュニティ活動</h2>
+        <h2 class="sec-title">登壇・コミュニティ活動</h2>
+
+        <h3 class="group-title">Kaggle 関係</h3>
 
         <div class="sub-title">主催</div>
         <div class="item">
@@ -338,7 +322,7 @@
           <div class="meta"><a href="https://www.kaggle.com/competitions/26-shinnen-3-dp" target="_blank" rel="noopener">コンペページ</a></div>
         </div>
 
-        <div class="sub-title">登壇</div>
+        <div class="sub-title">Kaggler会での登壇</div>
         <ul>
           <li>2026-08 : 第6回 関東Kaggler会 でLT登壇 : <a href="https://speakerdeck.com/sugupoko/20260807-di-6hui-guan-dong-kagglerhui-lt-clawxi-bot-xangitoshi-meru-ji-sikunai-kaggle" target="_blank" rel="noopener">スライド</a><br>
             <span class="meta">Kaggle ソロの孤独感を、Discord 常駐の AI ボット「xangi」を相棒に和らげながら競技を続ける工夫を紹介</span></li>
@@ -352,10 +336,58 @@
             <span class="meta">優勝した HMS（脳波・有害脳活動分類）コンペの解法振り返り。信号処理とモデルのアンサンブル、チーム戦略を共有</span></li>
         </ul>
         <p class="meta">ほかの登壇資料は <a href="https://speakerdeck.com/sugupoko" target="_blank" rel="noopener">Speaker Deck</a> に掲載。</p>
+
+        <h3 class="group-title">研究・学会関係</h3>
+
+        <div class="sub-title">所属</div>
+        <div class="item">
+          <h3>日本デジタルパソロジー研究会（JSDP）技師ワーキンググループ — メンバー</h3>
+          <div class="meta">2026 – · 病理技師が中心となり、デジタルパソロジーの導入・運用に関する知識共有と教育を進めるWG。エンジニアとして教材作成・データ解析を担当</div>
+          <div class="meta"><a href="https://jsdpmtwg.wixsite.com/my-site-9/about-us" target="_blank" rel="noopener">メンバー紹介</a></div>
+        </div>
+
+        <div class="sub-title">学会・研究会での登壇</div>
+        <ul>
+          <li>2026-11 : 第65回日本臨床細胞学会（秋期大会）メタバース座談会【エンジニア×現場】「細胞診×AI・プログラミング 超入門 ＆ 現場の『こんなの欲しい！』座談会」司会・進行・プレゼンター : <a href="https://www.jscc65atm.jp/metaverse_detail.html" target="_blank" rel="noopener">座談会スケジュール</a></li>
+          <li>2026-11 : 第65回日本臨床細胞学会（秋期大会）メタバース企画「デジタルパソロジーの未来を体感しよう！」談話会5「システムを組んでみたい人、プロが指導します！」担当 : <a href="https://www.jscc65atm.jp/metaverse_kikaku_1.html" target="_blank" rel="noopener">企画ページ</a> ／ <a href="https://github.com/sugupoko/pathology-shift-demo" target="_blank" rel="noopener">デモ（GitHub）</a></li>
+          <li>2026-08 : 第24回 日本デジタルパソロジー・AI研究会総会（JSDP2026）OS3-2「機械学習コンペティションと医療AIの動向」</li>
+          <li>2026-02 : 第55回日本神経放射線学会 シンポジウム4「インフォマティクス」SY4-1「Kaggleで学ぶAI技術と医療AIの現場実装に向けて」 : <a href="https://cs-oto3.com/jsnr55/program.html" target="_blank" rel="noopener">プログラム</a></li>
+        </ul>
+
+        <h3 class="group-title">企業・大学イベント</h3>
+        <ul>
+          <li>2026-10 : 博報堂テクノロジーズ主催「AI×ドメイン実践ナレッジ共有会 〜5社の事例から学ぶAIと自社事業の掛け合わせ方〜」運営・登壇（「『どこ』から『なぜ』へ — 医療AIコンペの変化と、臨床検査の現場への落とし込み」） : <a href="https://hakuhodo-technologies.connpass.com/event/406497/" target="_blank" rel="noopener">イベントページ</a></li>
+          <li>2025-07 : 名古屋大学 DEC Integrity イベント 登壇 : <a href="https://dec.nagoya-u.ac.jp/integrity/16003.html" target="_blank" rel="noopener">イベントページ</a></li>
+        </ul>
       </section>
 
+      <section id="media">
+        <h2 class="sec-title">審査・寄稿・メディア</h2>
+
+        <div class="sub-title">審査員</div>
+        <ul>
+          <li>2026 : GENIAC-PRIZE 2026（経済産業省・NEDO）テーマ1 審査員（厚生労働省 領域） : <a href="https://geniac-prize.nedo.go.jp/theme1/" target="_blank" rel="noopener">審査員一覧</a></li>
+        </ul>
+
+        <div class="sub-title">寄稿</div>
+        <ul>
+          <li>2026 : Web記事 : Think IT 連載「Kaggleは○○に役立つ」第5回 —『Kaggleは「次の一歩へ踏み出す」のに役に立つ』（組み込み→画像AI→医療AI、3段階の越境が教えてくれたこと） : <a href="https://thinkit.co.jp/article/39425" target="_blank" rel="noopener">記事</a></li>
+          <li>2026 : 書籍 :「Kaggleのチュートリアル第7版」（カレーちゃん 著）に『成長速度を上げる「場」のつくり方』を寄稿。刊行記念オンラインイベントでLT・パネル登壇 : <a href="https://www.amazon.co.jp/dp/B0H71K7BSS/" target="_blank" rel="noopener">Amazon</a> ／ <a href="https://note.com/currypurin/n/nadeecf1c48d8" target="_blank" rel="noopener">イベント</a></li>
+        </ul>
+
+        <div class="sub-title">インタビュー・掲載</div>
+        <ul>
+          <li>2025 : 書籍インタビュー掲載 :「目指せメダリスト！Kaggle実験管理術 着実にコンペで成果を出すためのノウハウ」 : <a href="https://www.shoeisha.co.jp/book/detail/9784798187457" target="_blank" rel="noopener">書籍ページ</a></li>
+          <li>2024 : Sony「Discover Sony」Kaggle Master インタビュー : <a href="https://www.sony.com/ja/SonyInfo/DiscoverSony/articles/202412/KaggleMaster/" target="_blank" rel="noopener">記事</a></li>
+        </ul>
+      </section>
+
+       
+
       <section id="papers">
-        <h2 class="sec-title">Papers</h2>
+        <h2 class="sec-title">論文・受賞</h2>
+
+        <div class="sub-title">論文</div>
         
         <div class="item">
           <h3>Concept of dual-resolution light field imaging using an organic photoelectric conversion film for high-resolution light field photography </h3>
@@ -369,8 +401,11 @@
           <div class="meta">Suguru Kobayashi, Daisuke Sugimura, Takayuki Hamamoto</div>
         </div>
         
-      </section>     
-
+        <div class="sub-title">受賞</div>
+        <ul>
+          <li>2017 : 映像情報メディア学会 鈴木記念奨励賞</li>
+        </ul>
+      </section>
 
       <section id="education">
         <h2 class="sec-title">Education</h2>
